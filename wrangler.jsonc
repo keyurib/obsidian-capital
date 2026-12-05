@@ -1,0 +1,10 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "obsidian-capital",
+  "compatibility_date": "2026-11-01",
+  // Serve the Vite build produced by `npm run build`.
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
+  }
+}
